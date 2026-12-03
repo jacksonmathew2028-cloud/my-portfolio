@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Certificates | Jackson Thomas Portfolio</title>
+    <meta name="description" content="Professional and course certificates earned by Jackson Thomas.">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="profile.css">
+</head>
+
+<body>
+<header class="wrap"><nav aria-label="Main">
+<a class="brand" href="profile.html">Jackson Thomas</a>
+<a href="about.html">About</a>
+<a href="skills.html">Skills</a>
+<a href="projects.html">Projects</a>
+<a href="experience.html">Experience</a>
+<a href="certificates.html" aria-current="page">Certificates</a>
+<a href="contact.html">Contact</a>
+<button class="theme-toggle" id="themeToggle" type="button"><span id="themeIcon" aria-hidden="true">?</span><span id="themeLabel">Dark</span></button>
+</nav></header>
+<main class="page-content"><div class="page-heading"><div class="wrap"><p class="eyebrow">Learning in progress</p><h1>Certificates</h1><p>Open a certificate to see its image or visit its verification page.</p></div></div><section id="credentials">
+            <div class="wrap grid">
+                <h2>Certificates</h2>
+                <ul class="plain list">
+                    <li><span class="when">2025</span>
+                        <div>
+                            <h3><button type="button" class="cert" data-i="0">Oracle Cloud Infrastructure AI Foundations
+                                    Associate</button></h3>
+                            <p class="muted">Oracle</p>
+                        </div>
+                    </li>
+                    <li><span class="when">Dec 2025</span>
+                        <div>
+                            <h3><button type="button" class="cert" data-i="1">AWS Cloud Practitioner Essentials</button>
+                            </h3>
+                            <p class="muted">Amazon Web Services</p>
+                        </div>
+                    </li>
+                    <li><span class="when">Mar 2026</span>
+                        <div>
+                            <h3><button type="button" class="cert" data-i="2">Introduction to Model Context
+                                    Protocol</button></h3>
+                            <p class="muted">Anthropic</p>
+                        </div>
+                    </li>
+                    <li><span class="when">Mar 2026</span>
+                        <div>
+                            <h3><button type="button" class="cert" data-i="3">Claude Code in Action</button></h3>
+                            <p class="muted">Anthropic on Skilljar</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section></main>
+<dialog id="certDlg" aria-labelledby="certTitle">
+        <div class="dlg">
+            <div class="dlghead"><span id="certCount"></span><button type="button" class="btn"
+                    id="certClose">Close</button></div>
+            <h3 id="certTitle"></h3>
+            <p class="muted" id="certBy" style="margin:0"></p>
+            <div class="certframe" id="certFrame"></div>
+            <div class="dlgnav">
+                <button type="button" class="btn" id="certPrev">Previous</button>
+                <button type="button" class="btn" id="certNext">Next</button>
+                <a class="btn main sp" id="certLink" target="_blank" rel="noopener" hidden>Open certificate</a>
+            </div>
+        </div>
+    </dialog><script src="certificates.js"></script>
+<div class="page-switch wrap" role="navigation" aria-label="Portfolio pages"><a href="experience.html">Previous: Experience</a><a href="contact.html">Next: Contact</a></div><footer><div class="wrap page-footer"><span>Jackson Thomas, Idukki, Kerala, India</span><a href="profile.html">Back to home</a></div></footer>
+<script src="theme.js"></script>
+</body>
+</html>
